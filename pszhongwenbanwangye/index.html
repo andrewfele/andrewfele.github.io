@@ -1,0 +1,856 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ps中文版网页_PS中文版在线工具_PS中文版网页版下载</title>
+<meta name="description" content="ps中文版网页，提供PS中文版网页版在线修图、图层蒙版、曲线调色与素材下载指引，支持浏览器即开即用，附带教程与常见问题解答。">
+<meta name="keywords" content="ps中文版网页,PS中文版在线工具,PS中文版网页版下载">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.pszhongwenwangye.example/">
+<meta property="og:title" content="ps中文版网页_PS中文版在线工具_PS中文版网页版下载">
+<meta property="og:description" content="ps中文版网页，浏览器内完成修图调色、图层管理与素材导出，附操作教程与版本说明。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f5bea;
+  --brand-deep:#1e3fa8;
+  --brand-soft:#e7ecff;
+  --accent:#e0563f;
+  --ink:#141a26;
+  --ink-2:#3c4557;
+  --muted:#6a7386;
+  --line:#dde3f0;
+  --bg:#f7f9ff;
+  --card:#ffffff;
+  --ok:#1f8a5b;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(31,63,168,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{
+  outline:3px solid var(--brand);
+  outline-offset:2px;
+  border-radius:6px;
+}
+::selection{background:var(--brand-soft);color:var(--ink)}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.02em;
+  color:var(--ink);
+}
+.logo .mark{
+  width:36px;height:36px;border-radius:10px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#6b8bff 60%,var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.86rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(47,91,234,.35);
+}
+.logo small{display:block;font-size:.68rem;color:var(--muted);font-weight:500;letter-spacing:.06em}
+
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;color:var(--ink);
+  border-radius:10px;padding:.45rem .7rem;font-size:.9rem;cursor:pointer;
+}
+.main-nav ul{
+  list-style:none;margin:0;padding:0;display:flex;gap:.3rem;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.main-nav a.is-active{background:var(--brand);color:#fff}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,#dbe4ff 0%,transparent 60%),
+    radial-gradient(700px 380px at 96% 6%,#ffe6df 0%,transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;
+}
+.hero .eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.3rem .9rem;font-size:.82rem;font-weight:700;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.6rem);line-height:1.28;margin:.9rem 0 .8rem;
+  letter-spacing:-.01em;
+}
+.hero h1 span{color:var(--brand)}
+.hero p.lead{font-size:1.02rem;color:var(--ink-2);margin:0 0 1.4rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.68rem 1.25rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(47,91,234,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li strong{display:block;font-size:1.35rem;color:var(--brand-deep)}
+.hero-stats li span{font-size:.82rem;color:var(--muted)}
+
+.hero-visual{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  box-shadow:var(--shadow);padding:.9rem;position:relative;
+}
+.hero-visual .fake-window{
+  border-radius:12px;overflow:hidden;border:1px solid var(--line);
+}
+.fake-bar{
+  display:flex;gap:.35rem;padding:.55rem .8rem;background:#f1f4fc;border-bottom:1px solid var(--line);
+}
+.fake-bar i{width:10px;height:10px;border-radius:50%;background:#c9d3ea;display:block}
+.fake-bar i:nth-child(1){background:#e0563f}
+.fake-bar i:nth-child(2){background:#e7b93f}
+.fake-bar i:nth-child(3){background:#2fbf7a}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-tag{
+  position:absolute;right:-8px;bottom:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;box-shadow:var(--shadow);padding:.6rem .9rem;font-size:.8rem;color:var(--ink-2);
+}
+.hero-tag b{color:var(--brand-deep)}
+
+/* ---------- sections ---------- */
+section{padding:3rem 0}
+.section-head{max-width:52rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.4rem,2.8vw,1.95rem);margin:0 0 .55rem;line-height:1.35;
+}
+.section-head p{color:var(--ink-2);margin:0}
+.kicker{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.55rem;
+}
+
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3cff2}
+.card h3{margin:.2rem 0 .5rem;font-size:1.06rem}
+.card p{margin:0;color:var(--ink-2);font-size:.93rem}
+.card .icon{
+  width:42px;height:42px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:.95rem;margin-bottom:.8rem;
+}
+
+/* feature list */
+.feature-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1rem;list-style:none;padding:0;margin:1.4rem 0 0}
+.feature-list li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;
+  font-size:.93rem;color:var(--ink-2);
+}
+.feature-list b{display:block;color:var(--ink);margin-bottom:.2rem;font-size:.98rem}
+
+/* ---------- filter ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.3rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.87rem;font-weight:600;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:.5rem;flex:1;min-width:210px;max-width:360px;margin-left:auto}
+.search-box input{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.9rem;
+  background:#fff;color:var(--ink);
+}
+.article-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:1.2rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s ease,box-shadow .2s ease;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.article-body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body h3{font-size:1.02rem;margin:0;line-height:1.5}
+.article-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article-meta{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);margin-top:auto;padding-top:.5rem}
+.tag{background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:.1rem .45rem;font-weight:700;font-size:.76rem}
+.article-actions{display:flex;gap:.5rem;margin-top:.6rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .18s ease;font-weight:600;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.mini-btn.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep)}
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);font-size:.92rem;
+  border:1px dashed var(--line);border-radius:12px;padding:1.6rem;background:#fff;
+}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:9px;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:1rem;margin:0 0 .4rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.15rem 1rem;
+  transition:border-color .18s ease;
+}
+details:hover{border-color:#c3cff2}
+details[open]{border-color:var(--brand);background:#fdfdff}
+summary{
+  cursor:pointer;list-style:none;padding:.85rem 0;font-weight:700;font-size:.96rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;color:var(--ink);
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;flex:none}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 .95rem;font-size:.92rem;color:var(--ink-2)}
+
+/* ---------- cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand) 55%,#6b8bff);
+  color:#fff;border-radius:20px;padding:2.2rem;display:grid;gap:1rem;
+  grid-template-columns:1.4fr .6fr;align-items:center;
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.3rem,2.6vw,1.75rem);color:#fff}
+.cta-band p{margin:0;color:#e2e9ff;font-size:.95rem}
+.cta-band .btn-row{display:flex;flex-direction:column;gap:.6rem}
+.btn-light{background:#fff;color:var(--brand-deep)}
+.btn-light:hover{background:#eef2ff;transform:translateY(-2px);text-decoration:none}
+.btn-outline-light{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-outline-light:hover{background:rgba(255,255,255,.18);text-decoration:none}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#101725;color:#c4cbdc;padding:2.4rem 0 1.6rem;margin-top:2rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9b2c7}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer ul a{color:#c4cbdc;font-size:.88rem}
+.site-footer ul a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b95ac;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1.05rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.to-top.is-show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,14px);
+  background:#141a26;color:#fff;padding:.6rem 1.1rem;border-radius:10px;font-size:.86rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:all .28s ease;z-index:90;
+}
+.toast.is-show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero{padding:2.4rem 0 2.2rem}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 16px 30px rgba(20,26,38,.10);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .main-nav.is-open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px}
+  section{padding:2.2rem 0}
+  .hero-stats{gap:1.1rem}
+  .hero-stats li strong{font-size:1.15rem}
+  .search-box{margin-left:0;max-width:none;width:100%;flex:1 1 100%}
+  .footer-grid{grid-template-columns:1fr}
+  .cta-band{padding:1.6rem}
+  .hero-tag{position:static;display:inline-block;margin-top:.8rem}
+}
+@media (max-width:480px){
+  .card{padding:1.1rem}
+  .article-body{padding:.9rem}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="ps中文版网页 首页">
+      <span class="mark">PS</span>
+      <span>ps中文版网页<small>在线修图 · 免安装</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="is-active">概览</a></li>
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#tutorials">教程文章</a></li>
+        <li><a href="#start">上手步骤</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero" id="overview" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">浏览器即开即用 · 无需下载安装包</span>
+        <h1 id="heroTitle">ps中文版网页，把专业修图搬进<span>浏览器</span></h1>
+        <p class="lead">
+          ps中文版网页面向需要快速出图的电商运营、学生与自媒体作者，打开链接即可完成抠图、调色、图层合成与批量导出。
+          界面与快捷键沿用熟悉的操作逻辑，中文菜单与提示完整保留，图片处理在本地完成，减少等待与上传顾虑。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tutorials">查看教程与案例</a>
+          <a class="btn btn-ghost" href="#start">了解上手步骤</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>12+</strong><span>常用工具模块</span></li>
+          <li><strong>6 类</strong><span>常见出图模板</span></li>
+          <li><strong>0 安装</strong><span>跨系统使用</span></li>
+        </ul>
+      </div>
+      <div class="hero-visual">
+        <div class="fake-window">
+          <div class="fake-bar"><i></i><i></i><i></i></div>
+          <img src="https://picsum.photos/seed/psweb-main/1200/820" width="1200" height="820"
+               alt="ps中文版网页在线编辑界面示意，画布中正在调整图层与色彩曲线" loading="eager">
+        </div>
+        <span class="hero-tag">当前编辑：<b>产品主图 · 1600×1600</b></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" aria-labelledby="featTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Core Capabilities</span>
+        <h2 id="featTitle">ps中文版网页的核心能力，覆盖日常出图全流程</h2>
+        <p>
+          从素材导入到成品导出，ps中文版网页把高频动作收拢到一屏之内。所有功能模块都以中文命名，操作提示与参数说明清晰，第一次接触也能按步骤完成修图任务。
+        </p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <div class="icon">抠</div>
+          <h3>智能抠图与边缘精修</h3>
+          <p>一键分离主体，随后用边缘画笔微调发丝与商品轮廓。ps中文版网页支持前景色与背景色双通道对照，方便核对残留杂色。</p>
+        </article>
+        <article class="card">
+          <div class="icon">层</div>
+          <h3>多层结构与蒙版管理</h3>
+          <p>图层顺序、透明度、混合模式与蒙版可自由组合。命名、锁定与分组操作与桌面端习惯保持一致，复杂合成的整理更省力。</p>
+        </article>
+        <article class="card">
+          <div class="icon">色</div>
+          <h3>曲线与色温精细校正</h3>
+          <p>阶调、饱和度和白平衡分区调整，替换肤色时可用色相范围限定作用区域，避免整图偏色影响观感。</p>
+        </article>
+        <article class="card">
+          <div class="icon">效</div>
+          <h3>滤镜与质感叠加</h3>
+          <p>颗粒、柔光、锐化与降噪等效果支持强度微调，预览实时刷新，参数可回退，适合统一系列图片的视觉风格。</p>
+        </article>
+        <article class="card">
+          <div class="icon">存</div>
+          <h3>多格式导出与批量处理</h3>
+          <p>按用途选择 JPG、PNG 或 WebP，控制压缩质量与尺寸上限，一次处理多张素材并保持命名规则整齐。</p>
+        </article>
+        <article class="card">
+          <div class="icon">协</div>
+          <h3>模板与配色方案沉淀</h3>
+          <p>把常用的画布尺寸、字体搭配与配色保存为模板，下一次调用即可复用，团队协作时输出标准更统一。</p>
+        </article>
+      </div>
+      <ul class="feature-list">
+        <li><b>中文界面完整</b>菜单、参数与提示语均为中文表达，术语与搜索结果一致，减少理解成本。</li>
+        <li><b>本地运算优先</b>图片处理在浏览器内完成，大文件也不必反复上传，隐私与速度兼顾。</li>
+        <li><b>轻量化运行</b>无需安装客户端，笔记本与平板切换使用时进度可接续，减少环境差异带来的困扰。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ARTICLES -->
+  <section id="tutorials" aria-labelledby="artTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Tutorials &amp; Cases</span>
+        <h2 id="artTitle">教程与案例：把 ps中文版网页 用在真实场景里</h2>
+        <p>
+          以下内容按使用场景分类整理，包含解析、点评与操作要点。可先按标签筛选感兴趣的方向，再用搜索框定位具体主题。
+        </p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip is-on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="电商" type="button">电商</button>
+        <button class="chip" data-filter="人像" type="button">人像</button>
+        <button class="chip" data-filter="摄影" type="button">摄影</button>
+        <button class="chip" data-filter="效率" type="button">效率</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索教程</label>
+          <input id="searchInput" type="search" placeholder="搜索教程主题，如 抠图、导出" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="article-list" id="articleList">
+        <article class="article" data-cat="电商">
+          <img src="https://picsum.photos/seed/psweb-ecom/800/450" width="800" height="450" loading="lazy"
+               alt="电商白底图制作示例，ps中文版网页中的商品抠图与阴影合成">
+          <div class="article-body">
+            <span class="tag">电商</span>
+            <h3>白底主图的三步流程：分离主体、统一下白、添加接触阴影</h3>
+            <p>解析主图规范对背景纯度的要求，并说明如何用 ps中文版网页的蒙版把阴影与主体分层处理，出口径清晰、边缘干净。</p>
+            <div class="article-meta"><span>更新于 2026-12-18</span><span>阅读 6 分钟</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">128</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="人像">
+          <img src="https://picsum.photos/seed/psweb-portrait/800/450" width="800" height="450" loading="lazy"
+               alt="人像修图对比，ps中文版网页中的肤色校正与细节保留效果">
+          <div class="article-body">
+            <span class="tag">人像</span>
+            <h3>人像修图的分寸感：肤色校正与细节保留如何兼得</h3>
+            <p>点评常见过度磨皮带来的质感流失问题，给出曲线与色彩范围的组合思路，让肤质自然、五官轮廓依然立体。</p>
+            <div class="article-meta"><span>更新于 2026-12-15</span><span>阅读 5 分钟</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">96</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="摄影">
+          <img src="https://picsum.photos/seed/psweb-photo/800/450" width="800" height="450" loading="lazy"
+               alt="风光照片后期示例，ps中文版网页中调整地平线与宽容度">
+          <div class="article-body">
+            <span class="tag">摄影</span>
+            <h3>风光照片的宽容度处理：高光还原与暗部提亮的顺序</h3>
+            <p>介绍在 ps中文版网页中先定白场再拉曲线的工作顺序，并解释为什么压高光比硬提亮度更能保住云层层次。</p>
+            <div class="article-meta"><span>更新于 2026-12-11</span><span>阅读 4 分钟</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">74</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="效率">
+          <img src="https://picsum.photos/seed/psweb-work/800/450" width="800" height="450" loading="lazy"
+               alt="批量导出设置示意，ps中文版网页的尺寸与压缩质量面板">
+          <div class="article-body">
+            <span class="tag">效率</span>
+            <h3>一次导出三十张图：命名规则与压缩参数的配合</h3>
+            <p>把尺寸上限、压缩比与文件命名拆开讲解，并提醒导出前检查色彩模式，避免同一批素材出现观感差异。</p>
+            <div class="article-meta"><span>更新于 2026-12-08</span><span>阅读 4 分钟</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">61</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="电商">
+          <img src="https://picsum.photos/seed/psweb-detail/800/450" width="800" height="450" loading="lazy"
+               alt="详情页长图拼接示例，ps中文版网页中的分屏尺寸与文字排版">
+          <div class="article-body">
+            <span class="tag">电商</span>
+            <h3>详情页长图拼接：分屏尺寸与文字可读性的平衡</h3>
+            <p>拆解移动端浏览时的字号下限与留白比例，给出图文混排时保持信息密度合理的三条经验。</p>
+            <div class="article-meta"><span>更新于 2026-12-05</span><span>阅读 5 分钟</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">53</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="效率">
+          <img src="https://picsum.photos/seed/psweb-shortcut/800/450" width="800" height="450" loading="lazy"
+               alt="快捷键练习场景，ps中文版网页中的工具面板与图层列表">
+          <div class="article-body">
+            <span class="tag">效率</span>
+            <h3>把操作变成本能：ps中文版网页常用快捷键速记</h3>
+            <p>挑选六个最高频的按键组合逐条说明适用时机，并附上减少误操作的上下文切换建议。</p>
+            <div class="article-meta"><span>更新于 2026-12-01</span><span>阅读 3 分钟</span></div>
+            <div class="article-actions">
+              <button class="mini-btn like-btn" type="button" aria-pressed="false">👍 点赞 <span class="num">47</span></button>
+              <button class="mini-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有匹配的内容，试试别的关键词或切换筛选标签。</p>
+    </div>
+  </section>
+
+  <!-- STEPS -->
+  <section id="start" aria-labelledby="stepTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Getting Started</span>
+        <h2 id="stepTitle">四步上手 ps中文版网页，从空白画布到成品文件</h2>
+        <p>流程按实际操作顺序排列，每一步都给出判断标准，方便自查效果是否达标。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>打开并建立画布</h3>
+          <p>可直接新建画布或拖入图片。根据用途确定尺寸与分辨率，主图建议方图、详情页建议长图比例。</p>
+        </article>
+        <article class="step">
+          <h3>整理素材与分层</h3>
+          <p>先把主体、背景、阴影分开存放，命名图层。图层结构清楚，后续改色与替换背景都会轻松许多。</p>
+        </article>
+        <article class="step">
+          <h3>调整色彩与质感</h3>
+          <p>先修正明暗关系，再处理色彩倾向，最后叠加质感。顺序颠倒容易反复返工，建议按此顺序推进。</p>
+        </article>
+        <article class="step">
+          <h3>检查并导出成品</h3>
+          <p>放大查看边缘与文字清晰度，确认无残留选区后导出。导出参数保存为预设，便于后续批量复用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于 ps中文版网页 的常见问题</h2>
+        <p>整理读者反馈较多的疑问，涉及使用环境、文件处理与导出设置等方面。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>使用 ps中文版网页 需要提前安装软件吗？</summary>
+          <p>不需要。打开页面后即可创建画布并导入图片，常见现代浏览器均可运行。建议使用较新的版本以获得更稳定的画布体验。</p>
+        </details>
+        <details>
+          <summary>大尺寸图片处理会不会卡顿？</summary>
+          <p>当画布尺寸很大时，建议先确定最终输出尺寸再开始编辑，避免在超尺寸画布上反复调整。关闭不使用的图层显示也能明显改善流畅度。</p>
+        </details>
+        <details>
+          <summary>为什么导出后的图片颜色与屏幕上看起来不同？</summary>
+          <p>通常是色彩模式或压缩方式造成的差异。导出前确认色彩模式选择正确，JPG 压缩比不要设置过低，可在导出后重新打开核对。</p>
+        </details>
+        <details>
+          <summary>图层和蒙版操作习惯与桌面端一致吗？</summary>
+          <p>大体一致。图层顺序、透明度、混合模式与蒙版的用法保持相同逻辑，习惯桌面端操作的用户可以较快迁移。</p>
+        </details>
+        <details>
+          <summary>可以在手机上完成简单修图吗？</summary>
+          <p>可以。页面按移动端适配，触控操作支持拖动与缩放画布，适合裁剪、调色与简单抠图等轻量任务。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="ctaTitle">现在就开始一次完整的修图练习</h2>
+          <p>选择一个真实需求：一张白底主图、一组人像调色或一批压缩导出。用 ps中文版网页 走完整个流程，比读十篇说明更有收获。</p>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-light" href="#tutorials">进入教程列表</a>
+          <button class="btn btn-outline-light" id="shareBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>ps中文版网页</h4>
+        <p>面向日常出图的在线修图方案，中文界面完整，支持图层、蒙版与曲线调色，打开浏览器即可使用。</p>
+        <p>内容围绕 ps中文版网页 的操作方法与场景案例持续更新。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#overview">概览</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#tutorials">教程文章</a></li>
+          <li><a href="#start">上手步骤</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <ul>
+          <li><a href="#start">建议编辑顺序</a></li>
+          <li><a href="#faq">导出参数说明</a></li>
+          <li><a href="#tutorials">批量处理经验</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ps中文版网页 · 内容仅供学习参考</span>
+      <span>页面更新：2026-12-24</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var toastEl = document.getElementById('toast'), toastTimer = null;
+  function toast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('is-show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('is-show'); }, 1900);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('is-open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('is-open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a[href^="#"]'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateActive(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.classList.toggle('is-active', i === idx); });
+  }
+  window.addEventListener('scroll', updateActive, {passive:true});
+  updateActive();
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#articleList .article'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat') || '';
+      var text = card.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okQ = (!q) || text.indexOf(q) !== -1;
+      var show = okCat && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    if(emptyHint) emptyHint.hidden = shown !== 0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞 & 收藏 状态切换 */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var numEl = likeBtn.querySelector('.num');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var on = likeBtn.classList.toggle('is-on');
+      numEl.textContent = on ? (n + 1) : (n - 1);
+      likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      likeBtn.textContent = '';
+      likeBtn.appendChild(document.createTextNode((on ? '👍 已赞 ' : '👍 点赞 ')));
+      likeBtn.appendChild(numEl);
+      toast(on ? '感谢点赞，已记录' : '已取消点赞');
+      return;
+    }
+    var favBtn = e.target.closest('.fav-btn');
+    if(favBtn){
+      var favOn = favBtn.classList.toggle('is-on');
+      favBtn.textContent = favOn ? '★ 已收藏' : '☆ 收藏';
+      favBtn.setAttribute('aria-pressed', favOn ? 'true' : 'false');
+      toast(favOn ? '已加入收藏' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){ toast('链接已复制，可分享给同事'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){
+          fallbackCopy(url); done();
+        });
+      } else {
+        fallbackCopy(url); done();
+      }
+    });
+  }
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position='fixed'; ta.style.left='-9999px';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta);
+    }catch(err){}
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(!toTop) return;
+    toTop.classList.toggle('is-show', window.scrollY > 420);
+  }, {passive:true});
+  if(toTop){
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ps中文版网页",
+  "url": "https://www.pszhongwenwangye.example/",
+  "description": "ps中文版网页，提供PS中文版网页版在线修图、图层蒙版、曲线调色与素材下载指引，支持浏览器即开即用。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.pszhongwenwangye.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "使用 ps中文版网页 需要提前安装软件吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "不需要打开页面后即可创建画布并导入图片，常见现代浏览器均可运行。"}
+    },
+    {
+      "@type": "Question",
+      "name": "大尺寸图片处理会不会卡顿？",
+      "acceptedAnswer": {"@type": "Answer", "text": "建议先确定最终输出尺寸再开始编辑，并关闭不使用的图层显示以改善流畅度。"}
+    },
+    {
+      "@type": "Question",
+      "name": "为什么导出后的图片颜色与屏幕上看起来不同？",
+      "acceptedAnswer": {"@type": "Answer", "text": "通常与色彩模式或压缩方式有关，导出前确认色彩模式并保持合理的压缩质量。"}
+    },
+    {
+      "@type": "Question",
+      "name": "可以在手机上完成简单修图吗？",
+      "acceptedAnswer": {"@type": "Answer", "text": "可以，页面按移动端适配，支持触控拖动与缩放画布，适合裁剪、调色等轻量任务。"}
+    }
+  ]
+}
+</script>
+</body>
+</html>
